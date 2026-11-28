@@ -3108,7 +3108,7 @@ if(!SAVE.v){const shift=o=>{const n={};for(const k in o){const i=+k;n[(!isNaN(i)
 if(SAVE.v===2){const conv=o=>{const n={};for(const k in o){const i=+k;n[(!isNaN(i)&&IDS_V2[i])?IDS_V2[i]:k]=o[k];}return n;};['clear','best','progs','sp'].forEach(k=>SAVE[k]=conv(SAVE[k]||{}));SAVE.v=3;try{localStorage.setItem(KEY,JSON.stringify(SAVE));}catch(e){}}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(SAVE));}catch(e){}}
 const S={si:0,prog:null,res:null,man:null,pick:null,fr:null,hx:null,dc:null,play:null,hint:0};
-const VERSION='0.26.3';
+const VERSION='0.26.4';
 const sid=i=>STAGES[i].id;
 const firstBonus=()=>STAGES.findIndex(s=>s.bonus);
 const stageNo=i=>{if(!STAGES[i]||!STAGES[i].bonus)return pad2(i+1);const c=CHAPTERS.find(c=>i>=c.range[0]&&i<c.range[1]);return (c&&c.prefix||'EX')+(i-(c?c.range[0]:firstBonus())+1);};

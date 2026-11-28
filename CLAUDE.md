@@ -11,6 +11,7 @@
   - HTML に data URI で埋め込んだ画像があれば、ファイルに書き出して置き換える（claude.ai のチャットで作った1ファイル版を取り込むときも、これを流せばよい）。
   - 画像の縦横サイズ（`IMGDIM`）と、`game/sw.js` の先読み一覧・`VERSION` も書き換える。
   - どこからも使われなくなった画像は消す（`icon-*` は残す）。
+- ホーム画面のアイコン（`icon-*.png`）は `python3 tools/make_icons.py` で立ち絵とロゴから作る。作り直したら `VERSION` を上げて `split_assets.py` を流す。
 
 ## 更新するとき
 - `game/index.html` の `VERSION` を上げてから `tools/split_assets.py` を流す。
